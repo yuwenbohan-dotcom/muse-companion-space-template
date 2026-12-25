@@ -1,0 +1,35 @@
+# Secrets — never commit credentials
+.env
+.env.*
+*.env
+credentials*
+*secret*
+*.pem
+*.key
+id_rsa*
+.secrets/
+
+# Generated voice assets (regenerate with your own voice; see docs/voice-library.md)
+*.mp3
+*.wav
+*.ogg
+*.m4a
+voice-clips/
+audio/
+
+# Personal character art / photos
+photos/
+album/
+*.local.png
+*.local.jpg
+
+# Runtime data
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Tooling
+node_modules/
+dist/
+.DS_Store
